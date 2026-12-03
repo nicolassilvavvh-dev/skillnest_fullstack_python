@@ -17,13 +17,15 @@ else:
 #sobresaliente > 6
 #aprobado > 4
 #reprobado < 4
-cal = int(input("Ingrese calificacion"))
-if num > 6:
-    print(f"calificacion {cal} es sobresaliente")
-elif num > 4:
-    print(f"calificacion {cal} esta aprobado")
+cal = float(input("Ingrese calificacion: "))
+if num <= 7 and cal >= 6:
+    print("sobresaliente")
+elif num <= 6.0 and cal >= 4.0:
+    print("aprobado")
+elif cal <= 4 and cal >= 1:
+    print("reprobado")
 else:
-    print(f"calificacion {cal} esta reprobado")
+    print("porfavor ingrese una calificacion")
 # '''
 # A pesar de que num es mayor que 50 y 100, la primera condicional que se cumpla es la única que se ejecutará.
 # Es por eso que solo imprimirá: "Número mayor a 50"
